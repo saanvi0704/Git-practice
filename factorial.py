@@ -7,4 +7,5 @@ for i in range(1, n + 1):
 
 print("Factorial:", fact)
 print("Program completed successfully!")
+print("Thank you for using my program!")
 # Learning git pull
